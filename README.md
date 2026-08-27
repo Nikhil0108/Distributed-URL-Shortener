@@ -81,10 +81,3 @@ http://localhost:8080/XyZ123
 ## 🤝 Contributing
 Contributions are welcome!
 Feel free to fork this repo and submit a pull request.
-
-## 📜 License
-This project is open-source and available under the MIT License.
-
-## 👩‍💻 Author
-**RiyaTechWorks**
-⭐ If you like this project, give it a star on GitHub!
